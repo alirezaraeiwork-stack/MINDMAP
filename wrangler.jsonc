@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mindmap",
+  "main": "src/worker/index.js",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mindmap-db",
+      "database_id": "58f12226-4588-45f5-a69f-0cb17d7a5754",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "GOOGLE_CLIENT_ID": "REPLACE_WITH_YOUR_GOOGLE_CLIENT_ID"
+  },
+  "observability": { "enabled": true }
+}

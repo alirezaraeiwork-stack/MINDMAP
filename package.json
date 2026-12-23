@@ -1,0 +1,14 @@
+{
+  "name": "mindmap",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MINDMAP - personal digital brain (step 1: foundation)",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "dev": "node tools/dev-server.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

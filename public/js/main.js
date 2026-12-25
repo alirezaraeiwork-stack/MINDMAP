@@ -3,7 +3,7 @@ import { defaultPrefs, parsePrefs } from './prefs.js';
 import { loadDevicePrefs, saveDevicePrefs, applyPrefs } from './theme.js';
 import { setLanguage, t } from './i18n.js';
 import { el } from './ui.js';
-import { loginView } from './views/login.js';
+import { loginView } from './views/landing.js';
 import { shell } from './views/shell.js';
 
 const GUEST_KEY = 'mm_guest'; // sessionStorage: cleared by the browser when the tab/app session ends
